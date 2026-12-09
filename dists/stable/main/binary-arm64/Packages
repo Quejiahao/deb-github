@@ -1,13 +1,13 @@
 Package: code-server
-Version: 4.149.0
+Version: 4.149.1
 Architecture: arm64
 Maintainer: Asher <asher@coder.com>
-Installed-Size: 689451
-Filename: ./pool/main/coder/code-server/v4.149.0/code-server_4.149.0_arm64.deb
-Size: 270018532
-MD5sum: e611a5f7a7c78b0e06df18eba8cd4b0d
-SHA1: b1a2c87efa5cf69fadf8238786642f9a65e3ea00
-SHA256: aee17488deebbce0281f4232509ce4d9cb68ac4187d80719e4b7a01ac3bdbfd2
+Installed-Size: 689461
+Filename: ./pool/main/coder/code-server/v4.149.1/code-server_4.149.1_arm64.deb
+Size: 270020876
+MD5sum: 1b09c64e0944a67e315cd9e3705ed664
+SHA1: 46d885b592cece9bc108e64c6744f4be6151b305
+SHA256: 41f16f3bc1bfc311d797593e607b0603e2e16a083e26a850b55fa10dc052c589
 Section: devel
 Priority: optional
 Homepage: https://github.com/coder/code-server
