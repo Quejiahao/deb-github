@@ -15,15 +15,15 @@ Description: Run VS Code in the browser.
 Vendor: Coder
 
 Package: mihomo
-Version: 1.19.34
+Version: 1.19.35
 Architecture: amd64
 Maintainer: MetaCubeX <none@example.com>
-Installed-Size: 60531
-Filename: ./pool/main/MetaCubeX/mihomo/v1.19.34/mihomo-linux-amd64-v1-v1.19.34.deb
-Size: 22626330
-MD5sum: 1b3839eb9d986aa6e7dc33649b5daaba
-SHA1: a3d1e53af1dc545fdb2c03264ecb61cb510daad3
-SHA256: 559aa27ebb38ecbea379dac63c141bf898ebecee1260f6e003da36e95931c862
+Installed-Size: 60547
+Filename: ./pool/main/MetaCubeX/mihomo/v1.19.35/mihomo-linux-amd64-v2-v1.19.35.deb
+Size: 22630978
+MD5sum: c09aff0054eb3491c3240c14646244fe
+SHA1: 015e875954c4e869d3fd668688b60909d0f70bbe
+SHA256: 0e97d3ded3dc644912e8392510d328a54a77fd6b1c530076d97e2a57e5c1dbf9
 Section: net
 Priority: optional
 Homepage: https://wiki.metacubex.one/
@@ -33,15 +33,15 @@ License: GPL-3.0-or-later
 Vendor: none
 
 Package: mihomo
-Version: 1.19.34
+Version: 1.19.35
 Architecture: amd64
 Maintainer: MetaCubeX <none@example.com>
-Installed-Size: 60499
-Filename: ./pool/main/MetaCubeX/mihomo/v1.19.34/mihomo-linux-amd64-v2-v1.19.34.deb
-Size: 22614988
-MD5sum: 838e4bd7c59fc9dd83429256251e9a2d
-SHA1: 66594abdd97db9e8ea4652f16f6a1c5f41b8b2a6
-SHA256: 543f058c88605b2f34b061cef0f90bfd8b67f4dc9faf16d02524ff8049dca0cb
+Installed-Size: 60579
+Filename: ./pool/main/MetaCubeX/mihomo/v1.19.35/mihomo-linux-amd64-v1-v1.19.35.deb
+Size: 22646954
+MD5sum: 8976db1bc4d2b45064a3f5c9e2fae66c
+SHA1: c9a373087b7ba7a903b9e7c3d5d44a5ad13cda44
+SHA256: 25aab74a2f869f2914d630e1c4f418ea2cfb745741958d42e0937a5b06707568
 Section: net
 Priority: optional
 Homepage: https://wiki.metacubex.one/
@@ -51,15 +51,15 @@ License: GPL-3.0-or-later
 Vendor: none
 
 Package: mihomo
-Version: 1.19.34
+Version: 1.19.35
 Architecture: amd64
 Maintainer: MetaCubeX <none@example.com>
-Installed-Size: 60471
-Filename: ./pool/main/MetaCubeX/mihomo/v1.19.34/mihomo-linux-amd64-v1.19.34.deb
-Size: 22596908
-MD5sum: ffd7d23c5b0875d4236ddbfb38fd66ab
-SHA1: e4f8361df3c2fe9157d97bf8a238c3f966bc8312
-SHA256: 029c0ba0bb842b91a2ec1abc2803b9b7ba965388bdbfbb550f5af19644de3c29
+Installed-Size: 60523
+Filename: ./pool/main/MetaCubeX/mihomo/v1.19.35/mihomo-linux-amd64-v3-v1.19.35.deb
+Size: 22612946
+MD5sum: c31890766e589a6b0ae0f90247e0c356
+SHA1: a54bb3713c52abc719cfc98e9a0c68ea6d8b5794
+SHA256: ed3325b0c6d28976ae04a32c544f2cce79cc18b595eefdeee04202f41e691077
 Section: net
 Priority: optional
 Homepage: https://wiki.metacubex.one/
@@ -69,15 +69,15 @@ License: GPL-3.0-or-later
 Vendor: none
 
 Package: mihomo
-Version: 1.19.34
+Version: 1.19.35
 Architecture: amd64
 Maintainer: MetaCubeX <none@example.com>
-Installed-Size: 60471
-Filename: ./pool/main/MetaCubeX/mihomo/v1.19.34/mihomo-linux-amd64-v3-v1.19.34.deb
-Size: 22596914
-MD5sum: f99fcdf92197aac7a9377cc234726d75
-SHA1: 79fe23cb84316a4458945e35560670434f041675
-SHA256: 72d9d4b85cbbae056dd1af91bdaae4109410bc650e18bef0acaa7eb16963b3d8
+Installed-Size: 60523
+Filename: ./pool/main/MetaCubeX/mihomo/v1.19.35/mihomo-linux-amd64-v1.19.35.deb
+Size: 22612218
+MD5sum: ac685fad71853ba56b0f58f288e212dd
+SHA1: bae1faeb73f0949e0b77016f127fc2b913129060
+SHA256: 23012cdb995645cbeae3b68ed7930ab813e7374b21df465cfd6a08fe47c38bca
 Section: net
 Priority: optional
 Homepage: https://wiki.metacubex.one/

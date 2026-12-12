@@ -15,15 +15,15 @@ Description: Run VS Code in the browser.
 Vendor: Coder
 
 Package: mihomo
-Version: 1.19.34
+Version: 1.19.35
 Architecture: arm64
 Maintainer: MetaCubeX <none@example.com>
 Installed-Size: 56035
-Filename: ./pool/main/MetaCubeX/mihomo/v1.19.34/mihomo-linux-arm64-v1.19.34.deb
-Size: 20591824
-MD5sum: 2c4fa7e3fdf03f18fb9d76a7e82067f6
-SHA1: 42c1d88d998ac0c055fad9b0d6d6eaa0858973ae
-SHA256: 950a6d43543c9387f5ece6f0cd5a4288c7194cef0c1e7c246d83b56970e271ca
+Filename: ./pool/main/MetaCubeX/mihomo/v1.19.35/mihomo-linux-arm64-v1.19.35.deb
+Size: 20605636
+MD5sum: 33eaca9ce894508bd41a8576b2cd3137
+SHA1: 5184a1b8327c8a7f28c921c6fd53d908dfb09ffe
+SHA256: 1059ebd4714809641e2330c524f4185cc8bd8db4c1718ff43ae5506d98127641
 Section: net
 Priority: optional
 Homepage: https://wiki.metacubex.one/

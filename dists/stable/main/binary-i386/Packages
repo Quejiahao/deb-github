@@ -1,13 +1,13 @@
 Package: mihomo
-Version: 1.19.34
+Version: 1.19.35
 Architecture: i386
 Maintainer: MetaCubeX <none@example.com>
-Installed-Size: 55479
-Filename: ./pool/main/MetaCubeX/mihomo/v1.19.34/mihomo-linux-386-v1.19.34.deb
-Size: 21163238
-MD5sum: 01341b465e63e78cf409981890d14a9c
-SHA1: 875e5d89476eb65bb30c85db585b9e87341251e8
-SHA256: 9b20f5251f3fc2eba17289eed563d3e751c3574c8998c0d9b02722306edb7a49
+Installed-Size: 55515
+Filename: ./pool/main/MetaCubeX/mihomo/v1.19.35/mihomo-linux-386-v1.19.35.deb
+Size: 21178774
+MD5sum: b5f05fb2ae6453268f2e1bea3053cf29
+SHA1: c2c74a42110e56eb6ee4d06e67ff9d00a75c268e
+SHA256: 5e356b3f47f005f150dbd5426bceaa21dcbe61d6584cadc776f1fbb98f7c7eb9
 Section: net
 Priority: optional
 Homepage: https://wiki.metacubex.one/
