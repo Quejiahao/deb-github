@@ -1,13 +1,13 @@
 Package: code-server
-Version: 4.150.0
+Version: 4.151.0
 Architecture: amd64
 Maintainer: Asher <asher@coder.com>
-Installed-Size: 605754
-Filename: ./pool/main/coder/code-server/v4.150.0/code-server_4.150.0_amd64.deb
-Size: 225563374
-MD5sum: 724034cef9605422057914ca8090b2b9
-SHA1: 369aec234d54ccb5aa0c34004e5a8dd01e15ac76
-SHA256: 534c93fc2c137fbc1f4a3ae7a883b41dadd60c3741f7b9dc08a4965d41a5adb3
+Installed-Size: 609530
+Filename: ./pool/main/coder/code-server/v4.151.0/code-server_4.151.0_amd64.deb
+Size: 227872528
+MD5sum: e6e66d66db961fd989c31657b45892d9
+SHA1: 41cfe108cbaf1739d4b4c8187aa603682d071821
+SHA256: e1b6f213383e0c5021ee5652a68769b99879fbdcc01cc0eac01a16967143be01
 Section: devel
 Priority: optional
 Homepage: https://github.com/coder/code-server
@@ -55,11 +55,11 @@ Version: 1.19.35
 Architecture: amd64
 Maintainer: MetaCubeX <none@example.com>
 Installed-Size: 60523
-Filename: ./pool/main/MetaCubeX/mihomo/v1.19.35/mihomo-linux-amd64-v3-v1.19.35.deb
-Size: 22612946
-MD5sum: c31890766e589a6b0ae0f90247e0c356
-SHA1: a54bb3713c52abc719cfc98e9a0c68ea6d8b5794
-SHA256: ed3325b0c6d28976ae04a32c544f2cce79cc18b595eefdeee04202f41e691077
+Filename: ./pool/main/MetaCubeX/mihomo/v1.19.35/mihomo-linux-amd64-v1.19.35.deb
+Size: 22612218
+MD5sum: ac685fad71853ba56b0f58f288e212dd
+SHA1: bae1faeb73f0949e0b77016f127fc2b913129060
+SHA256: 23012cdb995645cbeae3b68ed7930ab813e7374b21df465cfd6a08fe47c38bca
 Section: net
 Priority: optional
 Homepage: https://wiki.metacubex.one/
@@ -73,11 +73,11 @@ Version: 1.19.35
 Architecture: amd64
 Maintainer: MetaCubeX <none@example.com>
 Installed-Size: 60523
-Filename: ./pool/main/MetaCubeX/mihomo/v1.19.35/mihomo-linux-amd64-v1.19.35.deb
-Size: 22612218
-MD5sum: ac685fad71853ba56b0f58f288e212dd
-SHA1: bae1faeb73f0949e0b77016f127fc2b913129060
-SHA256: 23012cdb995645cbeae3b68ed7930ab813e7374b21df465cfd6a08fe47c38bca
+Filename: ./pool/main/MetaCubeX/mihomo/v1.19.35/mihomo-linux-amd64-v3-v1.19.35.deb
+Size: 22612946
+MD5sum: c31890766e589a6b0ae0f90247e0c356
+SHA1: a54bb3713c52abc719cfc98e9a0c68ea6d8b5794
+SHA256: ed3325b0c6d28976ae04a32c544f2cce79cc18b595eefdeee04202f41e691077
 Section: net
 Priority: optional
 Homepage: https://wiki.metacubex.one/
