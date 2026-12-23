@@ -36,24 +36,6 @@ Package: mihomo
 Version: 1.19.35
 Architecture: amd64
 Maintainer: MetaCubeX <none@example.com>
-Installed-Size: 60523
-Filename: ./pool/main/MetaCubeX/mihomo/v1.19.35/mihomo-linux-amd64-v3-v1.19.35.deb
-Size: 22612946
-MD5sum: c31890766e589a6b0ae0f90247e0c356
-SHA1: a54bb3713c52abc719cfc98e9a0c68ea6d8b5794
-SHA256: ed3325b0c6d28976ae04a32c544f2cce79cc18b595eefdeee04202f41e691077
-Section: net
-Priority: optional
-Homepage: https://wiki.metacubex.one/
-Description: The universal proxy platform.
-Bug: https://github.com/MetaCubeX/mihomo/issues
-License: GPL-3.0-or-later
-Vendor: none
-
-Package: mihomo
-Version: 1.19.35
-Architecture: amd64
-Maintainer: MetaCubeX <none@example.com>
 Installed-Size: 60579
 Filename: ./pool/main/MetaCubeX/mihomo/v1.19.35/mihomo-linux-amd64-v1-v1.19.35.deb
 Size: 22646954
@@ -78,6 +60,24 @@ Size: 22612218
 MD5sum: ac685fad71853ba56b0f58f288e212dd
 SHA1: bae1faeb73f0949e0b77016f127fc2b913129060
 SHA256: 23012cdb995645cbeae3b68ed7930ab813e7374b21df465cfd6a08fe47c38bca
+Section: net
+Priority: optional
+Homepage: https://wiki.metacubex.one/
+Description: The universal proxy platform.
+Bug: https://github.com/MetaCubeX/mihomo/issues
+License: GPL-3.0-or-later
+Vendor: none
+
+Package: mihomo
+Version: 1.19.35
+Architecture: amd64
+Maintainer: MetaCubeX <none@example.com>
+Installed-Size: 60523
+Filename: ./pool/main/MetaCubeX/mihomo/v1.19.35/mihomo-linux-amd64-v3-v1.19.35.deb
+Size: 22612946
+MD5sum: c31890766e589a6b0ae0f90247e0c356
+SHA1: a54bb3713c52abc719cfc98e9a0c68ea6d8b5794
+SHA256: ed3325b0c6d28976ae04a32c544f2cce79cc18b595eefdeee04202f41e691077
 Section: net
 Priority: optional
 Homepage: https://wiki.metacubex.one/
