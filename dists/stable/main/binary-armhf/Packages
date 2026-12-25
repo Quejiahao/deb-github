@@ -1,13 +1,13 @@
 Package: mihomo
-Version: 1.19.35
+Version: 1.19.36
 Architecture: armhf
 Maintainer: MetaCubeX <none@example.com>
-Installed-Size: 54883
-Filename: ./pool/main/MetaCubeX/mihomo/v1.19.35/mihomo-linux-armv7-v1.19.35.deb
-Size: 20930458
-MD5sum: 9a0ee269e752683a42b2cef1547deb23
-SHA1: 597c8bd5e8b22e433f7732f305f2ffbbd009699d
-SHA256: 57abee1b817b42e7e2c619622ae22c451312e8cc835ab973f84a70e705ccacaf
+Installed-Size: 60579
+Filename: ./pool/main/MetaCubeX/mihomo/v1.19.36/mihomo-linux-armv7-v1.19.36.deb
+Size: 23159602
+MD5sum: 50a58a509b1ab215ccd687776acd0bf2
+SHA1: d6e8b3cd1d5fa3ba0c55982be029b496524d12e5
+SHA256: 9e866a67fd9477eaae440317819eb62c7bcbff75ea4d07416ecc63c343b4d967
 Section: net
 Priority: optional
 Homepage: https://wiki.metacubex.one/
