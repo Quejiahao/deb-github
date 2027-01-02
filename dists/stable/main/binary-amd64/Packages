@@ -19,11 +19,11 @@ Version: 1.19.36
 Architecture: amd64
 Maintainer: MetaCubeX <none@example.com>
 Installed-Size: 66535
-Filename: ./pool/main/MetaCubeX/mihomo/v1.19.36/mihomo-linux-amd64-v3-v1.19.36.deb
-Size: 24971792
-MD5sum: 39d1bbbdbce0704522f58d08553781d7
-SHA1: d088eb8f31de22931befd07af16dcb6dff6eacf7
-SHA256: 1df445c2262962f4991b1fdf85b064a1db59a979fbf0af093fac39c133e73525
+Filename: ./pool/main/MetaCubeX/mihomo/v1.19.36/mihomo-linux-amd64-v1.19.36.deb
+Size: 24971422
+MD5sum: 020dc01a6c00344a1f07795a7e992ee0
+SHA1: c720c9c87295cb53776540978b5e41cbc8e74f58
+SHA256: baa9feb72fbce1d949e35366105656476199c6d4644d5f36bbf5546db2c16f0e
 Section: net
 Priority: optional
 Homepage: https://wiki.metacubex.one/
@@ -73,11 +73,11 @@ Version: 1.19.36
 Architecture: amd64
 Maintainer: MetaCubeX <none@example.com>
 Installed-Size: 66535
-Filename: ./pool/main/MetaCubeX/mihomo/v1.19.36/mihomo-linux-amd64-v1.19.36.deb
-Size: 24971422
-MD5sum: 020dc01a6c00344a1f07795a7e992ee0
-SHA1: c720c9c87295cb53776540978b5e41cbc8e74f58
-SHA256: baa9feb72fbce1d949e35366105656476199c6d4644d5f36bbf5546db2c16f0e
+Filename: ./pool/main/MetaCubeX/mihomo/v1.19.36/mihomo-linux-amd64-v3-v1.19.36.deb
+Size: 24971792
+MD5sum: 39d1bbbdbce0704522f58d08553781d7
+SHA1: d088eb8f31de22931befd07af16dcb6dff6eacf7
+SHA256: 1df445c2262962f4991b1fdf85b064a1db59a979fbf0af093fac39c133e73525
 Section: net
 Priority: optional
 Homepage: https://wiki.metacubex.one/
